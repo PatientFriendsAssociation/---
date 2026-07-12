@@ -1,0 +1,186 @@
+body {
+    font-family: 'Tajawal', sans-serif;
+    background: #F7FBFB;
+    color: #333;
+    margin: 0;
+    line-height: 1.8;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5efef;
+    padding: 15px 0;
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 90px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #1FA7A8;
+    font-weight: 600;
+}
+
+.back-link {
+    margin-left: auto;
+    background: #1FA7A8;
+    color: #fff !important;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    background: #188b8c;
+}
+
+.hero {
+    background: #F7FBFB;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    color: #1FA7A8;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.4rem;
+    font-weight: 700;
+    max-width: 800px;
+    margin: auto;
+}
+
+main.container {
+    padding: 40px 0;
+}
+
+.page-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #1FA7A8;
+    margin-bottom: 20px;
+}
+
+.page-title i {
+    color: #1FA7A8;
+    font-size: 1.3rem;
+}
+
+main h3 {
+    color: #1FA7A8;
+    margin-top: 25px;
+}
+
+main ul {
+    padding-right: 20px;
+}
+
+main li {
+    margin-bottom: 8px;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: right;
+}
+
+table th {
+    background: #1FA7A8;
+    color: #fff;
+    font-weight: 700;
+}
+
+.important-note {
+    font-weight: 700;
+}
+
+.footer {
+    background: #F7FBFB;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #666;
+    border-top: 1px solid #e5efef;
+}
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    .logo-box {
+        flex-direction: row;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .navbar {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .back-link {
+        margin-left: 0;
+        order: -1;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h2 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+    }
+
+    .page-title {
+        justify-content: center;
+        text-align: center;
+    }
+
+    table {
+        min-width: 700px;
+    }
+}
